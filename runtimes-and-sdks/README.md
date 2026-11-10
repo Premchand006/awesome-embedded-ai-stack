@@ -1,4 +1,4 @@
-# Runtimes & SDKs
+# Edge AI Inference Runtimes & SDKs: TensorRT, OpenVINO, ONNX Runtime, LiteRT & RKNN
 
 "**Which runtime do I use?**" is the single most common edge-AI question — and the honest answer is that your **hardware mostly decides for you**. This section maps each runtime to where it shines, with deep-dive pages for the big ones.
 
@@ -32,3 +32,9 @@ A common production pattern: **prototype with ONNX Runtime**, then **switch the 
 - **Qualcomm AI Hub** ([aihub.qualcomm.com](https://aihub.qualcomm.com/)) — compile/benchmark/deploy **150+** models to Snapdragon; export to LiteRT, ONNX Runtime, or **QNN**. Repo: [qualcomm/ai-hub-models](https://github.com/quic/ai-hub-models).
 - **Apache TVM** ([tvm.apache.org](https://tvm.apache.org/)) — a compiler stack (now a top-level Apache project, latest **v0.22.0**, **TVM Unity** = Relax + TensorIR). Underpins **MLC-LLM** and several vendor compilers (e.g., Axelera Voyager). Use it when you need to target hardware without a first-party runtime, or to squeeze a specific model.
 - **Model optimization** (quantization/pruning) lives in [deployment-and-optimization](../deployment-and-optimization/): OpenVINO **NNCF**, **ONNX Runtime quantization**, **TensorRT Model Optimizer**.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

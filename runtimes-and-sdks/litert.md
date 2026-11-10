@@ -35,3 +35,9 @@ The MCU path (Arduino, ESP32, Arm Cortex-M, DSPs) — kilobytes to a few megabyt
 This is the **Embedded AI** tier from [concepts](../concepts-and-definitions/). For a hands-on intro, see the [TinyML starter ideas](../beginner-projects/) and pair with platforms like Edge Impulse for data collection and deployment.
 
 **Strengths:** tiny footprint, huge device support, mature. **Trade-off:** smaller op coverage than full runtimes; quantization (INT8) is usually required for MCUs.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

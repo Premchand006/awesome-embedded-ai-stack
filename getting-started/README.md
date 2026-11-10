@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started with Edge AI: Choose Your First Board
 
 **Day 0 → Day 7.** Pick a board, set it up, and run your first model. If you've never touched an edge device, start here.
 
@@ -53,3 +53,9 @@ Run one project end-to-end before reading more theory. Momentum beats perfection
 
 ## Step 5 — Follow the roadmap
 Now go deep, in order: **[knowledge-roadmap.md](../knowledge-roadmap.md)**.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

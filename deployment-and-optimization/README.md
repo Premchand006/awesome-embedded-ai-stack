@@ -1,4 +1,4 @@
-# Deployment & Optimization
+# Edge AI Deployment & Optimization: Export, Quantization & Profiling
 
 The last mile: take a trained model and make it **small, fast, and shippable** on your target device — then keep it running in the field. This is where Phase 6 of the [roadmap](../knowledge-roadmap.md) lives.
 
@@ -63,3 +63,9 @@ For fleets of devices, the pattern is: containerize the inference app, deploy/ve
 - [ ] Benchmarked **on-device** for latency/FPS/power, with cooling representative of production.
 - [ ] Pipeline (not just model) profiled; preprocessing optimized.
 - [ ] Update/rollback path for models in the field.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

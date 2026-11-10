@@ -1,4 +1,4 @@
-# Knowledge Roadmap: Beginner → Advanced
+# Edge AI & Physical AI Learning Roadmap: Beginner → Advanced
 
 A concrete, phase-by-phase path for going from "I know some Python" to "I can ship a real-time, on-device AI pipeline." Each phase lists **what to learn**, **why it matters**, and **where to go next** in this repo.
 
@@ -99,3 +99,9 @@ flowchart TD
 | Robotics-focused | Fast-track to Phase 5 after a Phase 2–3 detour |
 
 Curated learning resources for every phase: **[awesome-resources](awesome-resources/)**.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](README.md)** · [Hardware](hardware-landscape/README.md) · [Runtimes](runtimes-and-sdks/README.md) · [Pipelines](edge-pipelines/README.md) · [Robotics](robotics-and-ros2/README.md) · [Projects](beginner-projects/README.md) · [Deprecations](renames-and-deprecations.md) · [Resources](awesome-resources/README.md)

@@ -1,4 +1,4 @@
-# Concepts & Definitions
+# Edge AI vs Embedded AI vs Physical AI: Concepts & Definitions
 
 The vocabulary, explained so a newcomer actually understands it. These distinctions decide which hardware and runtime you choose, so it's worth ten minutes.
 
@@ -43,3 +43,9 @@ For a chatbot, 300 ms is fine. For a robot arm or a drone avoiding an obstacle, 
 - **Availability** — the device keeps working when the network doesn't.
 
 ➡️ Continue to [hardware-landscape](../hardware-landscape/) to map these concepts onto real boards, or [knowledge-roadmap.md](../knowledge-roadmap.md) to start learning.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

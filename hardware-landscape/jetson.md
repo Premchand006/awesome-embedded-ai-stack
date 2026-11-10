@@ -1,4 +1,4 @@
-# NVIDIA Jetson
+# NVIDIA Jetson for Edge AI: Orin Nano Super, AGX Orin & AGX Thor
 
 The most complete edge-AI/robotics platform: a single software stack (**JetPack**) spanning CUDA, **TensorRT**, **DeepStream**, and **Isaac ROS**, from a $249 dev kit up to a humanoid-class supercomputer. If you want one ecosystem to learn deeply, this is it.
 
@@ -41,3 +41,9 @@ What you'll actually use on a Jetson:
 - ⚠️ Memory is **shared** CPU/GPU — watch your budget on large models.
 
 ➡️ First project: [Jetson YOLO detection](../beginner-projects/jetson-yolo-detection.md).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

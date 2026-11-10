@@ -1,4 +1,4 @@
-# Raspberry Pi + Hailo
+# Raspberry Pi 5 + Hailo: AI HAT+ and AI HAT+ 2 for Edge AI
 
 The cheapest credible path into real edge AI. A **Raspberry Pi 5** plus a **Hailo** accelerator gives you hardware-accelerated computer vision (and, with the newest HAT, on-device generative AI) for a fraction of a Jetson's cost — with the biggest beginner community anywhere.
 
@@ -41,3 +41,9 @@ On Raspberry Pi OS the integration is largely turnkey: `sudo apt install hailo-a
 - ⚠️ Custom (non-zoo) models require compiling with the Dataflow Compiler — a learning curve.
 
 ➡️ First project: [Pi 5 + Hailo live detection](../beginner-projects/pi5-hailo-live-detection.md).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

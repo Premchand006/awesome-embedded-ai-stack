@@ -1,4 +1,4 @@
-# Robotics & ROS 2
+# Robotics & ROS 2 for Physical AI: Isaac ROS, Holoscan & Cosmos
 
 Where edge inference becomes **Physical AI**: perception feeding planning, control, and actuation, fusing multiple sensors in real time. **ROS 2** is the de-facto middleware; **NVIDIA Isaac ROS** is the leading GPU-accelerated perception stack.
 
@@ -51,3 +51,9 @@ flowchart LR
 **NVIDIA Cosmos** ([nvidia.com/en-us/ai/cosmos](https://www.nvidia.com/en-us/ai/cosmos/), [paper arXiv:2501.03575](https://arxiv.org/abs/2501.03575)) is a family of **world foundation models** for Physical AI: **Predict** (generate future world states), **Transfer** (turn structured inputs into photoreal synthetic data), and **Reason** (vision-language reasoning). They feed the "simulate" stage and the training of **vision-language-action (VLA)** models that run at the edge. This is the frontier the field is moving toward.
 
 ➡️ Learn it in order: [knowledge-roadmap Phase 5–7](../knowledge-roadmap.md). Hardware: [Jetson](../hardware-landscape/jetson.md).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

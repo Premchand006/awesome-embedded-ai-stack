@@ -58,3 +58,9 @@
 - **NPU not found** → ensure `hailo-all` installed and you rebooted; reseat the M.2/ribbon; check the HAT is enabled in `raspi-config`.
 - **Camera not detected** → `libcamera-hello` / `rpicam-hello` to test the CSI camera; for USB use `--input /dev/video0`.
 - **Low FPS** → confirm you're on the Hailo path (not CPU); use the active cooler (thermal throttling kills FPS).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

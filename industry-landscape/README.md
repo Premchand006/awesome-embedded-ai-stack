@@ -1,4 +1,4 @@
-# Industry Landscape
+# Edge AI Industry Landscape: Market Size, Vendors & Applications
 
 Why this skill set is worth learning, who the players are, and where the growth is. Figures are from public market research (2025–2026) — **scope and definitions vary widely**, so we cite the range rather than a single hero number.
 
@@ -55,3 +55,9 @@ This hub exists to fix exactly these:
 4. **Tracking change** — renames/deprecations (TFLite→LiteRT, Coral, ROS LTS). → [deprecations](../renames-and-deprecations.md)
 
 *Figures here are approximate and sourced from public summaries of paywalled reports; verify against the original before citing in formal work.*
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

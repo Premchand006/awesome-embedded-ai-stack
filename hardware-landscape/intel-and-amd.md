@@ -1,4 +1,4 @@
-# Intel (OpenVINO) & AMD (Ryzen AI)
+# Intel (OpenVINO) & AMD (Ryzen AI) for Edge AI
 
 The "you already own the hardware" path. If you have a recent x86 laptop or edge server, you can run accelerated inference on its **CPU, integrated GPU, and NPU** without buying anything — and scale to discrete GPUs/cards later.
 
@@ -29,3 +29,9 @@ AMD brings NPUs to x86 laptops and, newly, to **embedded/industrial/automotive**
 - Already on an **Intel** machine → **OpenVINO** (most mature, best notebooks).
 - Already on an **AMD Ryzen AI** machine → **Ryzen AI Software** (ONNX flow).
 - Need **portability across both** → **[ONNX Runtime](../runtimes-and-sdks/onnx-runtime.md)** with the OpenVINO or appropriate Execution Provider.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

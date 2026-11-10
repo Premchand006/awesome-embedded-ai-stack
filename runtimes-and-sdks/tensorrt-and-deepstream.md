@@ -1,4 +1,4 @@
-# TensorRT & DeepStream
+# TensorRT & DeepStream: NVIDIA Edge AI Inference and Video Analytics
 
 NVIDIA's path to maximum on-device throughput. **TensorRT** optimizes and quantizes a model for a specific GPU; **DeepStream** wraps inference in a high-performance, multi-stream **video analytics** pipeline.
 
@@ -34,3 +34,9 @@ Results flow as structured metadata (`NvDsBatchMeta`) you can read in C/C++ or P
 - **Need to ingest cameras/RTSP, detect + track + display, possibly many streams?** DeepStream (which uses TensorRT for the inference step).
 
 ➡️ Build it: [RTSP / DeepStream pipeline](../edge-pipelines/gstreamer-and-deepstream.md) and the [Jetson YOLO quick-win](../beginner-projects/jetson-yolo-detection.md).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

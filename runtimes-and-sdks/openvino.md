@@ -1,4 +1,4 @@
-# OpenVINO
+# OpenVINO for Edge AI: Intel CPU, iGPU, NPU & Arc Inference
 
 Intel's inference toolkit for **CPU, integrated GPU, NPU (Core Ultra), and Arc** GPUs — the best way to use x86 silicon you already own, and increasingly capable for on-device generative AI.
 
@@ -33,3 +33,9 @@ result = compiled([input_tensor])
 - **Intel DL Streamer** (GStreamer-based) for video pipelines, mirroring DeepStream on the Intel side.
 
 **Strengths:** no new hardware, mature, excellent learning notebooks, strong CPU/iGPU/NPU coverage. **Trade-off:** peak throughput trails a dedicated GPU/NPU card for the heaviest workloads.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

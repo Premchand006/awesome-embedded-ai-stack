@@ -1,4 +1,4 @@
-# Awesome Physical AI & Edge AI Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Edge AI, Embedded AI & Physical AI Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated, vendor-neutral list of high-quality resources for Physical AI, Edge AI, and Embedded AI — official docs, SDKs, learning material, example repos, and research.
 
@@ -11,7 +11,6 @@ Only currently-maintained, authoritative, or high-signal resources are listed. S
 - [Learning: video & courses](#learning-video--courses)
 - [Research & landscape](#research--landscape)
 - [Other awesome lists](#other-awesome-lists)
-- [Suggested GitHub topics](#suggested-github-topics)
 
 ## Official docs & SDKs
 - [ONNX Runtime](https://onnxruntime.ai) - Portable inference across CPU/GPU/NPU via Execution Providers.
@@ -32,7 +31,7 @@ Only currently-maintained, authoritative, or high-signal resources are listed. S
 ## Hardware vendors
 - [NVIDIA Jetson modules](https://developer.nvidia.com/embedded/jetson-modules) - Orin Nano Super → AGX Orin → AGX Thor.
 - [Raspberry Pi AI documentation](https://www.raspberrypi.com/documentation/computers/ai.html) - AI HAT+ / AI HAT+ 2 (Hailo).
-- [Hailo](https://hailo.ai) - Hailo-8/8L/10H edge AI processors; HailoRT, TAPPAS, Model Zoo.
+- [Hailo](https://hailo.ai) - Edge AI processors (8, 8L, 10H) with HailoRT, TAPPAS, and a Model Zoo.
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2) - Toolchain for the RK3588 NPU.
 - [Axelera AI](https://axelera.ai) - Metis AIPU and the Voyager SDK.
 - [SiMa.ai MLSoC](https://sima.ai/mlsoc) - Multimodal MLSoC/Modalix and the Palette SDK.
@@ -63,7 +62,19 @@ Only currently-maintained, authoritative, or high-signal resources are listed. S
 ## Other awesome lists
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - The index of awesome lists and the quality manifesto.
 - [choushunn/awesome-RK3588](https://github.com/choushunn/awesome-RK3588) - Actively maintained RK3588 resource list.
-- [rcmalli/awesome-edge-ai](https://github.com/rcmalli/awesome-edge-ai) - Edge-AI tools (verify currency; some entries are dated).
-- [tobymcclean/awesome-edge-ai](https://github.com/tobymcclean/awesome-edge-ai) - Edge-AI references (verify currency).
+- [Premchand006/awesome-edge-ai](https://github.com/Premchand006/awesome-edge-ai) - Companion Edge AI Field Guide: TinyML and on-device AI roadmap with runnable projects.
+- [Premchand006/awesome-physical-ai](https://github.com/Premchand006/awesome-physical-ai) - Companion Physical AI Field Guide: NPUs, hardware comparisons, VLA and world models.
+- [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) - Embedded programming at large, including an ML-on-MCU section.
+- [gigwegbe/tinyml-papers-and-projects](https://github.com/gigwegbe/tinyml-papers-and-projects) - TinyML papers and projects.
+- [keon/awesome-physical-ai](https://github.com/keon/awesome-physical-ai) - Physical AI research papers (VLA, world models, robot foundation models).
+- [natnew/awesome-physical-ai](https://github.com/natnew/awesome-physical-ai) - Engineering-oriented Physical AI and embodied AI catalog.
+- [rcmalli/awesome-edge-ai](https://github.com/rcmalli/awesome-edge-ai) - Edge-AI tools (last updated 2019; many entries are dated).
+- [tobymcclean/awesome-edge-ai](https://github.com/tobymcclean/awesome-edge-ai) - Edge-AI references (last updated 2023; verify currency).
 
-*Found a great resource — or a dead link? [Open a PR](../CONTRIBUTING.md). Curation only stays useful if it stays current.*
+*Found a great resource, or a dead link? Open a PR following the contribution guide above. Curation only stays useful if it stays current.*
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md)

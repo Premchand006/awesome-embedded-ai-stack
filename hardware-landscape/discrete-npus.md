@@ -1,4 +1,4 @@
-# Discrete Edge NPUs
+# Discrete Edge AI NPUs: Hailo, Axelera Metis, SiMa.ai, MemryX & Kneron
 
 Add an AI accelerator to an existing x86/Arm host via **M.2 or PCIe**. This is the fastest-growing slice of edge hardware — and where the 2025–2026 shift to **generative AI at the edge** (on-module DRAM enabling LLMs/VLMs) is most visible.
 
@@ -46,3 +46,9 @@ Add an AI accelerator to an existing x86/Arm host via **M.2 or PCIe**. This is t
 | Max multi-stream CV throughput | **Axelera Metis** (benchmark first) |
 | Full multimodal SoC for a product | **SiMa.ai Modalix** |
 | Milliwatt embedded vision | **Kneron** |
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

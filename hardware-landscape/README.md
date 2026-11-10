@@ -1,4 +1,4 @@
-# Hardware Landscape
+# Edge AI Hardware Landscape (2026): Jetson, Raspberry Pi + Hailo, RK3588, Intel, AMD & NPUs
 
 Every major Physical/Edge AI platform, with the specs that matter and the trade-offs vendors don't put on the box. **All figures verified around May 2026** — TOPS, prices, and SDK versions change, so check the linked official page before buying.
 
@@ -44,3 +44,9 @@ Every major Physical/Edge AI platform, with the specs that matter and the trade-
 - **Battery sensor, always-on:** MCU + LiteRT for Microcontrollers.
 
 Then pick a runtime in [runtimes-and-sdks](../runtimes-and-sdks/).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

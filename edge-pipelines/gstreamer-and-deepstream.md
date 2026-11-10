@@ -1,4 +1,4 @@
-# GStreamer & DeepStream
+# GStreamer & DeepStream for Edge AI Video Pipelines
 
 GStreamer is the open-source multimedia framework that underpins most edge-AI **video** pipelines. DeepStream (NVIDIA), DL Streamer (Intel), and Hailo TAPPAS are all built on it — so the concepts here transfer everywhere.
 
@@ -46,3 +46,9 @@ This single graph can scale from one camera to many by feeding more sources into
 - `GST_DEBUG=3 gst-launch-1.0 ...` to see negotiation errors.
 - Caps mismatches are the #1 problem — print pad caps and insert `videoconvert`/`nvvidconv` where formats differ.
 - Test each stage incrementally (source → sink first, then add inference).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

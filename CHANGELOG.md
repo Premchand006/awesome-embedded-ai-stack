@@ -4,6 +4,12 @@ All notable changes to this hub are documented here. Dates are `YYYY-MM-DD`.
 This project loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
+### Changed
+- README: added an answer-first summary, an FAQ (board choice, Coral, LiteRT, AI HAT+, edge vs Physical AI, runtimes, TOPS, ROS 2), and a Companion Guides section; headings no longer carry emoji so anchors stay stable; runtime rows link to their deep-dive pages.
+- Hero image: compressed from 961 KB to 171 KB and fixed its aspect ratio; added descriptive alt text.
+- All section pages: descriptive titles and a consistent navigation footer linking back to the hub.
+- Resources: added the companion guides and other active sister lists; fixed awesome-lint errors.
+
 - Add more quick-win project pages (Coral caveat demo, TFLite-Micro keyword spotting, ROS 2 perception).
 - Expand `diagrams/` with rendered architecture images.
 

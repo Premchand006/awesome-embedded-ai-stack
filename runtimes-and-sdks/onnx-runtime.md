@@ -1,4 +1,4 @@
-# ONNX Runtime
+# ONNX Runtime for Edge AI: Execution Providers Explained
 
 The portable backbone of edge inference. Export almost any model to the open **ONNX** format, then run it across CPUs, GPUs, and NPUs by selecting an **Execution Provider (EP)** — write once, deploy widely.
 
@@ -43,3 +43,9 @@ print(outputs[0].shape)
 - Quantize ONNX models with ORT's quantization tools ([optimization](../deployment-and-optimization/)).
 
 **Strengths:** broadest hardware reach, stable API, strong tooling. **Trade-off:** a dedicated vendor runtime (TensorRT/OpenVINO) can edge out ORT on peak throughput for a fixed target.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

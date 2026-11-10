@@ -1,4 +1,4 @@
-# Beginner Quick-Wins
+# Beginner Edge AI Projects: Weekend Quick-Wins on Real Hardware
 
 Run something real on real hardware **before** going deep on theory. Each project lists exact hardware, difficulty, time, and the learning outcome. We link to **official** tutorials for the steps (so they don't go stale) and add the gotchas that actually trip people up.
 
@@ -23,3 +23,9 @@ Run something real on real hardware **before** going deep on theory. Each projec
 
 ## Want to add a project?
 Use the template in [CONTRIBUTING.md](../CONTRIBUTING.md#quick-win-template), add a file here, and add a row to the table above. Quick-wins are the **highest-value contributions** to this hub — they prove it's practical, not just a link collection.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

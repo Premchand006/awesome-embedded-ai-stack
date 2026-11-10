@@ -1,4 +1,4 @@
-# Renames & Deprecations (2024–2026)
+# Edge AI Renames & Deprecations (2024–2026): LiteRT, Coral, AI HAT+, ROS 2
 
 > [!IMPORTANT]
 > **This is the canonical Renames & Deprecations page.** The companion repos
@@ -90,3 +90,9 @@ The edge-AI ecosystem renamed, deprecated, and discontinued a lot between 2024 a
 | "ROS 2 Foxy/Galactic" | EOL — use **Lyrical Luth** or **Jazzy** (LTS) |
 
 *Spot something stale or out of date? Please [open a PR](CONTRIBUTING.md) — keeping this page current is one of the most valuable contributions you can make.*
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](README.md)** · [Hardware](hardware-landscape/README.md) · [Runtimes](runtimes-and-sdks/README.md) · [Pipelines](edge-pipelines/README.md) · [Robotics](robotics-and-ros2/README.md) · [Projects](beginner-projects/README.md) · [Roadmap](knowledge-roadmap.md) · [Resources](awesome-resources/README.md)

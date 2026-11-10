@@ -54,3 +54,9 @@ Better for multi-stream/RTSP and structured event output.
 - **No camera** → `ls /dev/video*` and try `source=1`; for CSI cameras follow the kit's CSI instructions.
 - **Old tutorial says 40 TOPS / JetPack 5** → use **JetPack 6.2** for the Super profile. ([why](../renames-and-deprecations.md))
 - **Low FPS** → confirm you're running the `.engine` (not the `.pt`) and that cooling is active.
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Pipelines](../edge-pipelines/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)

@@ -1,4 +1,4 @@
-# Edge Pipelines
+# Edge AI Pipelines: Camera → Inference → Action in Real Time
 
 Getting pixels (or sensor data) from a source into a model and results back out — in real time. This is where a lot of ML engineers get stuck, because the model is the easy part; the **pipeline** is the hard part.
 
@@ -39,3 +39,9 @@ When you combine camera + IMU + LiDAR/GPS, you need **state estimation**. In ROS
 For non-NVIDIA or portability-first deployments, a common pattern is an **ONNX Runtime** inference module deployed and monitored across a device fleet (e.g., containerized, with remote model updates). Start from the [ONNX Runtime page](../runtimes-and-sdks/onnx-runtime.md) and the [deployment guide](../deployment-and-optimization/).
 
 ➡️ Hands-on: [RTSP / DeepStream pipeline](gstreamer-and-deepstream.md), then the [beginner projects](../beginner-projects/).
+
+<!-- hub-nav -->
+
+---
+
+**[← Embodied Intelligence Guide](../README.md)** · [Hardware](../hardware-landscape/README.md) · [Runtimes](../runtimes-and-sdks/README.md) · [Robotics](../robotics-and-ros2/README.md) · [Projects](../beginner-projects/README.md) · [Roadmap](../knowledge-roadmap.md) · [Deprecations](../renames-and-deprecations.md) · [Resources](../awesome-resources/README.md)
