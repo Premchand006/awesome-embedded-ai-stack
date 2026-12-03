@@ -61,6 +61,7 @@ Only currently-maintained, authoritative, or high-signal resources are listed. S
 
 ## Other awesome lists
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - The index of awesome lists and the quality manifesto.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual guide linking robot hardware, embedded robotics software, models and evaluations to original sources.
 - [choushunn/awesome-RK3588](https://github.com/choushunn/awesome-RK3588) - Actively maintained RK3588 resource list.
 - [Premchand006/awesome-edge-ai](https://github.com/Premchand006/awesome-edge-ai) - Companion Edge AI Field Guide: TinyML and on-device AI roadmap with runnable projects.
 - [Premchand006/awesome-physical-ai](https://github.com/Premchand006/awesome-physical-ai) - Companion Physical AI Field Guide: NPUs, hardware comparisons, VLA and world models.
